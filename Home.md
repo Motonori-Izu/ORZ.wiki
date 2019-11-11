@@ -1,0 +1,1 @@
+![](http://imglf6.nosdn0.126.net/img/b0Y5VURheFdFdUJZaC80aUZLYVArVHlPelc0TmRjMUZ4NDhKU3lzRnIrKzJ0K1ZkaDAvQmVnPT0.jpeg?imageView&thumbnail=1680x0&quality=96&stripmeta=0&type=jpg%7Cwatermark&type=2&text=wqkgVmFybG5hTGFuZCAvIHZhcmxuYS5sb2Z0ZXIuY29t&font=bXN5aA==&gravity=southwest&dissolve=30&fontsize=240&dx=8&dy=10&stripmeta=0)Welcome to the ORZ wiki!
